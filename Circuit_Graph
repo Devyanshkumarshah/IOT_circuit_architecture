@@ -1,0 +1,15 @@
+Working of the HPMU (High-Priority Power Management Unit)
+•	During normal operation, the MOSFET (M1) remains OFF, and the load (R1) is isolated, resulting in negligible current consumption. 
+•	The supply source (V2) charges the micro-supercapacitor bank (C2) gradually through the charge pump network (D1, D2, C1). 
+•	When a priority event occurs, the control signal (V1) drives the gate of M1 HIGH, turning the MOSFET ON. 
+•	This creates a conduction path from the supercapacitor to the load, enabling rapid discharge and delivering a high current burst. 
+•	The diode (D3) ensures unidirectional current flow, preventing reverse current and isolating the supercapacitor during recharge. 
+•	After the event, M1 turns OFF, stopping current flow and allowing the supercapacitor to recharge for the next cycle.
+
+Load Current Graph 
+•	During idle intervals (0–5 ms and 7–25 ms), the load current remains approximately zero, indicating that the MOSFET is in the OFF state and the load is electrically isolated. 
+•	At ~5 ms and ~25 ms, the control signal activates the MOSFET, creating a conduction path between the supercapacitor and the load. 
+•	A sharp negative current spike (~–0.9 A) is observed immediately after switching, representing rapid discharge of the micro-supercapacitor bank into the load. 
+•	The negative polarity corresponds to LTspice current reference direction and indicates forward energy flow from the capacitor to the load. 
+•	Following the peak, the current settles to a lower magnitude (~–0.18 A), indicating a transition from transient discharge to a quasi-steady conduction phase. 
+•	The absence of a positive spike confirms that the isolation diode (D3) successfully prevents reverse current flow from the supply.
