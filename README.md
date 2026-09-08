@@ -4,7 +4,7 @@ This project mainly contains Sensor Node and Gateway(allows the node's data to e
 
 **Sensor Node**
   Functio - to read data through sensor(temp, IMU) and pass the data to desired Gateway, when it gets **Emergency data** it provides a burst of power.
-  Architecture - The sensor node includes: Microsupercapacitor Bank(MSB) and a Reconfigurable Charge Pump Circuit(RCPC) Controlled by (HPMU)
+  Architecture - The sensor node includes: Microsupercapacitor Bank(MSB) and a Reconfigurable Charge Pump Circuit(RCPC).
   Before a critical data transmission, the RCPC quickly charges the MSB to deliver a short, high-energy burst to the radio transceiver.
   this reduces transmission retries and total energy per bit.
   (Through this repo i will show the circuit diagram of HPMU through LT spice and the graph obtained)
