@@ -10,7 +10,7 @@ This project mainly contains Sensor Node and Gateway(allows the node's data to e
   (Through this repo i will show the circuit diagram of HPMU through LT spice and the graph obtained)
 
 **Network Gateway Apparatus**
-  The gateway integrates a High-Priority Triage Engine(HPTE) implemented on an FPGA
+  The gateway integrates a High-Priority Triage Engine(HPTE)
   The HPTE is placed before the CPU, directly after signal demodulation, to process at hardware speed
   it classifies incomming packets based on priority tags and routes them through either
     High priority Bus for urgent data, or
